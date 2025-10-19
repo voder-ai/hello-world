@@ -1,0 +1,21 @@
+{
+  "name": "hello-world",
+  "version": "1.0.0",
+  "type": "module",
+  "bin": {
+    "hello-world": "src/main.js"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "start": "node src/main.js"
+  },
+  "main": "src/main.js",
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {},
+  "devDependencies": {
+    "vitest": "^3.2.4"
+  }
+}
